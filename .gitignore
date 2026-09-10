@@ -1,0 +1,18 @@
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Local configuration
+config.php
+
+# XAMPP uploads
+uploads/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Temporary files
+*.log
